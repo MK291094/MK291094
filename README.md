@@ -1,7 +1,7 @@
 <!--- [![Visitors](https://visitor-badge.glitch.me/badge?page_id=formidablae.visitor-badge)](https://github.com/formidablae) -->
 <!--- <img width="0em" src="https://visitor-badge.glitch.me/badge?page_id=formidablae.visitor-badge" /> -->
 <h3 align="center">
-	Hi MK :smile:
+	Hi iam Manoj Kaipa :smile:
 </h3>
 
 <h4 align="center">
